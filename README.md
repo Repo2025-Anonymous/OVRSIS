@@ -38,7 +38,7 @@ In each pair, the upper row uses CMC and the lower row uses a single prompt. War
 
 With **ViT-L/14** trained on **DLRSD**, our method reaches **50.13% mean mIoU** across eight datasets, compared with **46.21%** for RSKT-Seg under the same protocol.
 
-The column headers give the training dataset and CLIP backbone. Each cell shows **mIoU / mACC (%)** from [Table I of the paper](TCSVT2026_OVRSIS.pdf#page=6). The last row gives the reported means across all eight datasets, including the training domain.
+The column headers give the training dataset and CLIP backbone. Each cell shows **mIoU / mACC (%)**. The last row gives the reported means across all eight datasets, including the training domain.
 
 | Evaluation dataset | DLRSD · ViT-B | DLRSD · ViT-L | iSAID · ViT-B | iSAID · ViT-L |
 |:--|--:|--:|--:|--:|
