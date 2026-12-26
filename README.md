@@ -144,9 +144,6 @@ Repeat for every class in the vocabulary. The captions above illustrate the file
 
 </details>
 
-> [!IMPORTANT]
-> The [predictor](RSKT_Seg/modeling/transformer/RSKT_Seg_Predictor.py) substitutes template prompts for missing files or class keys. A matching key with the wrong number of captions raises an assertion. The commands below override all three JSON paths because some YAML files point to a different dataset or to 16-caption files.
-
 ## Pretrained encoders
 
 Place **one CLIP checkpoint** and **RS-DINO** in `pretrain/`. The [CLIP loader](RSKT_Seg/third_party/clip.py) reads local files. The four configurations below disable RemoteCLIP.
