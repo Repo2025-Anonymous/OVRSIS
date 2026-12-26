@@ -227,19 +227,6 @@ python demo/demo.py --config-file "$CONFIG" \
   TEST.SLIDING_WINDOW False MODEL.SEM_SEG_HEAD.POOLING_SIZES '[1,1]'
 ```
 
-## Citation
-
-If you use this work, please cite the manuscript.
-
-```bibtex
-@unpublished{wu2026prompts,
-  title  = {From Prompts to Manifolds: {LLM}-Empowered Open-Vocabulary Remote Sensing Image Segmentation},
-  author = {Wu, Ranwan and Shu, Xiangbo and Zhao, Fang and Xie, Guo-Sen},
-  year   = {2026},
-  note   = {Manuscript}
-}
-```
-
 ## Acknowledgments
 
 Our implementation builds on [RSKT-Seg](https://github.com/LiBingyu01/RSKT-Seg), [CAT-Seg](https://github.com/cvlab-kaist/CAT-Seg), [Detectron2](https://github.com/facebookresearch/detectron2) and [CLIP](https://github.com/openai/CLIP). We thank the RSKT-Seg authors for preparing OVRSISBench and the dataset creators for sharing their imagery and annotations.
