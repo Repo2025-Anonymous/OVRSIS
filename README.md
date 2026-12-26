@@ -1,8 +1,6 @@
 <div align="center">
 
-# From Prompts to Manifolds
-
-**LLM-Empowered Open-Vocabulary Remote Sensing Image Segmentation**
+# From Prompts to Manifolds: LLM-Empowered Open-Vocabulary Remote Sensing Image Segmentation**
 
 Ranwan Wu<sup>1</sup> · Xiangbo Shu<sup>1</sup> · Fang Zhao<sup>2</sup> · Guo-Sen Xie<sup>1,\*</sup>
 
