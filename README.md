@@ -168,9 +168,6 @@ These weights initialize the encoders. For evaluation and visualization, use a s
 
 The paper uses four RTX 4090 GPUs, a total batch size of 16, and 10,000 AdamW steps. The example below sets the paper's learning rate and weight decay explicitly. The [training code](RSKT_Seg/RSKT_Seg.py) applies binary cross-entropy with logits to one-hot targets.
 
-> [!NOTE]
-> The paper uses **τ = 10**. The current [decoder](RSKT_Seg/modeling/transformer/RSKT_Decoder.py) defaults to `temperature=20.0` in `text_continuous_manifolds`. To use the paper's value, change that default to `10.0` for both training and inference. The current top-K value is already 5.
-
 Set the source dataset and backbone once in Bash. Keep these variables in the same shell for evaluation and visualization.
 
 ```bash
