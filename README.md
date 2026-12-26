@@ -207,20 +207,6 @@ done
 
 For held-out validation on the training dataset, use `DLRSD_val_sem_seg` or `iSAID_val_sem_seg`. The full-dataset registrations can include training images. The original [`eval.sh`](eval.sh) also contains machine-specific paths and selects `model_0004999.pth` by default.
 
-## Visualization
-
-To overlay DLRSD labels on an image, replace `path/to/image.jpg` with your input path. The [demo](demo/demo.py) saves the overlay to `prediction.png`.
-
-```bash
-python demo/demo.py --config-file "$CONFIG" \
-  --input path/to/image.jpg --output prediction.png --opts \
-  MODEL.WEIGHTS "$CKPT" DATASETS.TEST "('DLRSD_all_sem_seg',)" \
-  MODEL.SEM_SEG_HEAD.TRAIN_CLASS_JSON "datasets/$SOURCE.json" \
-  MODEL.SEM_SEG_HEAD.TEST_CLASS_JSON datasets/DLRSD.json \
-  MODEL.SEM_SEG_HEAD.LLM_DES_CLASS_JSON datasets/descriptions/DLRSD.json \
-  TEST.SLIDING_WINDOW False MODEL.SEM_SEG_HEAD.POOLING_SIZES '[1,1]'
-```
-
 ## Acknowledgments
 
 Our implementation builds on [RSKT-Seg](https://github.com/LiBingyu01/RSKT-Seg), [CAT-Seg](https://github.com/cvlab-kaist/CAT-Seg), [Detectron2](https://github.com/facebookresearch/detectron2) and [CLIP](https://github.com/openai/CLIP). We thank the RSKT-Seg authors for preparing OVRSISBench and the dataset creators for sharing their imagery and annotations.
