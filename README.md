@@ -7,8 +7,6 @@ Ranwan Wu<sup>1</sup> · Xiangbo Shu<sup>1</sup> · Fang Zhao<sup>2</sup> · Guo
 <sup>1</sup> Nanjing University of Science and Technology &nbsp; &nbsp; <sup>2</sup> Nanjing University<br>
 <sup>\*</sup> Corresponding author
 
-[**Paper (PDF)**](TCSVT2026_OVRSIS.pdf) &nbsp; · &nbsp; [**Results**](#results) &nbsp; · &nbsp; [**Installation**](#installation) &nbsp; · &nbsp; [**Datasets**](#datasets) &nbsp; · &nbsp; [**Encoders**](#pretrained-encoders) &nbsp; · &nbsp; [**Training**](#training) &nbsp; · &nbsp; [**Evaluation**](#evaluation) &nbsp; · &nbsp; [**Citation**](#citation)
-
 </div>
 
 In an aerial image, a car and a storage tank can look alike when they occupy just a few pixels. A category name alone gives the model little guidance about which visual cues distinguish them. We describe each class in several ways and let the image determine which descriptions matter at each location.
